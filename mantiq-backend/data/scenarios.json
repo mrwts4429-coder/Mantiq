@@ -1,0 +1,530 @@
+[
+  {
+    "id": 1,
+    "phase": "calibration",
+    "type": "true_cause",
+    "title": "Smart Routing App",
+    "story": "A delivery company gave a navigation app that uses live traffic data to half of its drivers, chosen by lottery. Over the next month, average delivery time fell by 18% among drivers with the app and did not change among the others. Both groups covered the same districts, with about 1,200 deliveries each.",
+    "question": "Which explanation is best supported by the information given?",
+    "options": [
+      "Delivery times happened to vary between the two groups this month.",
+      "The app helped drivers avoid congested streets and shorten their trips.",
+      "The drivers who received the app were already the company's fastest drivers."
+    ],
+    "options_causal_claim": [
+      false,
+      true,
+      false
+    ],
+    "correct_option_index": 1,
+    "causal_cue_strength": 0.85,
+    "difficulty": 0.35,
+    "explanation": "Random assignment makes the two groups comparable from the start, and an 18% gap over about 1,200 deliveries each is unlikely to be chance. The app is the best-supported cause."
+  },
+  {
+    "id": 2,
+    "phase": "calibration",
+    "type": "confounder",
+    "title": "Beach Visits and Iced Drinks",
+    "story": "Over 14 summer weeks, a coastal town's beach attendance and its iced-drink sales rose and fell together. When the town compared only days with the same temperature, the two figures showed no relationship.",
+    "question": "Which explanation is best supported by the information given?",
+    "options": [
+      "Iced-drink promotions encourage residents to head to the beach.",
+      "The two figures moved together over 14 weeks purely by chance.",
+      "Hotter weather increases both beach attendance and demand for cold drinks."
+    ],
+    "options_causal_claim": [
+      true,
+      false,
+      false
+    ],
+    "correct_option_index": 2,
+    "causal_cue_strength": 0.8,
+    "difficulty": 0.5,
+    "explanation": "Temperature is a hidden common factor: once it is held constant the link vanishes, so it explains both."
+  },
+  {
+    "id": 3,
+    "phase": "calibration",
+    "type": "coincidence",
+    "title": "The Notebook and the Contest",
+    "story": "A student bought a new notebook on Sunday morning, as every student in her class did for the new semester. That afternoon the results of her music contest were published and she placed first. The judges had submitted their final scores on Friday.",
+    "question": "Which explanation is best supported by the information given?",
+    "options": [
+      "The purchase and the result were unrelated events that happened to fall on the same day.",
+      "Her careful preparation led her both to buy the notebook and to win the contest.",
+      "Buying the notebook boosted her confidence and so influenced the judges' scores."
+    ],
+    "options_causal_claim": [
+      false,
+      false,
+      true
+    ],
+    "correct_option_index": 0,
+    "causal_cue_strength": 0.6,
+    "difficulty": 0.45,
+    "explanation": "The scores were fixed two days before the purchase, so the purchase cannot have caused the result, and the notebook was a routine semester purchase."
+  },
+  {
+    "id": 4,
+    "phase": "calibration",
+    "type": "confounder",
+    "title": "Arriving Early and Task Completion",
+    "story": "An HR analysis of 200 employees over six months found that those who arrive 30 minutes early complete more tasks per day. The early arrivers were also the employees who had received the highest motivation ratings in the previous year's reviews.",
+    "question": "Which explanation is best supported by the information given?",
+    "options": [
+      "Arriving early gives employees quiet time that raises the number of tasks they complete.",
+      "Highly motivated employees both arrive early and complete more tasks.",
+      "Early arrivers completed more tasks by chance, with no link to their arrival time."
+    ],
+    "options_causal_claim": [
+      true,
+      false,
+      false
+    ],
+    "correct_option_index": 1,
+    "causal_cue_strength": 0.75,
+    "difficulty": 0.65,
+    "explanation": "Motivation is a likely common factor: it is linked to both arrival time and output, so the data do not show that arriving early itself raises output."
+  },
+  {
+    "id": 5,
+    "phase": "calibration",
+    "type": "coincidence",
+    "title": "Changing Seats During the Match",
+    "story": "A supporter watching an away match on TV moved to a different seat for the second half, because a guest had taken his usual one. Minutes later his team, which had lost its last six games, scored the winning goal.",
+    "question": "Which explanation is best supported by the information given?",
+    "options": [
+      "The match's high stakes made both the fan and the players change their behaviour.",
+      "Changing seats broke a streak of bad luck and helped the team score.",
+      "The goal and the change of seat were unrelated events that happened close together."
+    ],
+    "options_causal_claim": [
+      false,
+      true,
+      false
+    ],
+    "correct_option_index": 2,
+    "causal_cue_strength": 0.6,
+    "difficulty": 0.4,
+    "explanation": "A fan's seat at home has no physical or informational route to players on the pitch, and he moved only because a guest took his seat."
+  },
+  {
+    "id": 6,
+    "phase": "calibration",
+    "type": "true_cause",
+    "title": "Acoustic Panels in the Lecture Hall",
+    "story": "A school's lecture hall had a pronounced echo. On Monday, porous acoustic panels were fitted to its walls and nothing else changed. Measurements the day before and the day after showed the echo time dropped by about 40%, and it has stayed low for several weeks.",
+    "question": "Which explanation is best supported by the information given?",
+    "options": [
+      "The porous panels absorbed sound waves and reduced reflections inside the hall.",
+      "Changes in student numbers and seating reduced both noise and echo.",
+      "The drop in echo was a temporary fluctuation unrelated to the panels."
+    ],
+    "options_causal_claim": [
+      true,
+      false,
+      false
+    ],
+    "correct_option_index": 0,
+    "causal_cue_strength": 0.85,
+    "difficulty": 0.3,
+    "explanation": "The change appeared right after the panels were fitted, with nothing else changed, and it persisted; porous panels are designed to absorb sound, so they are the direct cause."
+  },
+  {
+    "id": 7,
+    "phase": "calibration",
+    "type": "confounder",
+    "title": "Firefighters and Fire Damage",
+    "story": "City records show that the more firefighters are sent to a fire, the greater the damage to the building. When fires of the same size on arrival are compared, the number of firefighters and the amount of damage show no relationship.",
+    "question": "Which explanation is best supported by the information given?",
+    "options": [
+      "The link between firefighter numbers and damage is a chance result in the city's records.",
+      "Sending more firefighters to a fire causes more damage to the building.",
+      "The size of the fire determines both how many firefighters are sent and how much damage occurs."
+    ],
+    "options_causal_claim": [
+      false,
+      true,
+      false
+    ],
+    "correct_option_index": 2,
+    "causal_cue_strength": 0.7,
+    "difficulty": 0.6,
+    "explanation": "Fire size is the hidden common factor: bigger fires bring more firefighters and cause more damage. Holding size constant removes the link."
+  },
+  {
+    "id": 8,
+    "phase": "calibration",
+    "type": "true_cause",
+    "title": "Fixing the Logout Bug",
+    "story": "Users of a web application were logged out unexpectedly several times a week, and the logs traced the problem to the session-management code. A patch for that code was released on Tuesday. In the six weeks since, no unexpected logout has been recorded, while the number of active users has stayed the same.",
+    "question": "Which explanation is best supported by the information given?",
+    "options": [
+      "Lower server load reduced errors and made sessions more stable at the same time.",
+      "The patch fixed the session-management fault that was causing the logouts.",
+      "The logouts stopped by chance during a temporary period of network stability."
+    ],
+    "options_causal_claim": [
+      false,
+      true,
+      false
+    ],
+    "correct_option_index": 1,
+    "causal_cue_strength": 0.8,
+    "difficulty": 0.45,
+    "explanation": "The patch targeted the exact fault identified in the logs, and the problem disappeared for six weeks with user numbers unchanged, which rules out load and chance."
+  },
+  {
+    "id": 9,
+    "phase": "calibration",
+    "type": "coincidence",
+    "title": "Herbal Tea and Server Crashes",
+    "story": "An employee switched from coffee to herbal tea on Monday. That week the company's main server crashed twice. The IT report traced both crashes to a failing storage disk, which was replaced on Friday.",
+    "question": "Which explanation is best supported by the information given?",
+    "options": [
+      "The change of drink and the crashes were unrelated events that fell in the same week.",
+      "The change of drink reduced his focus and caused the technical failures.",
+      "End-of-month pressure led both to his change of drink and to the crashes."
+    ],
+    "options_causal_claim": [
+      false,
+      true,
+      false
+    ],
+    "correct_option_index": 0,
+    "causal_cue_strength": 0.55,
+    "difficulty": 0.5,
+    "explanation": "The crashes had a documented technical cause, a failing disk, which leaves no route from a personal drink to the server."
+  },
+  {
+    "id": 10,
+    "phase": "calibration",
+    "type": "true_cause",
+    "title": "Controlled Watering Experiment",
+    "story": "A researcher randomly divided 60 identical seedlings into two groups kept in the same greenhouse with the same light and soil. One group was watered daily and the other received no water. After three weeks, 28 of the 30 unwatered seedlings had wilted, compared with 1 of the 30 watered ones.",
+    "question": "Which explanation is best supported by the information given?",
+    "options": [
+      "The wilting was a random fluctuation in the plants' natural life cycles.",
+      "Differences in the original quality of the seeds affected both drought tolerance and growth.",
+      "Watering was what kept the seedlings in the first group healthy."
+    ],
+    "options_causal_claim": [
+      false,
+      false,
+      true
+    ],
+    "correct_option_index": 2,
+    "causal_cue_strength": 0.9,
+    "difficulty": 0.35,
+    "explanation": "Random assignment rules out seed differences, and a gap of 28 versus 1 is far too large for chance; water is the cause."
+  },
+  {
+    "id": 11,
+    "phase": "calibration",
+    "type": "confounder",
+    "title": "Optional Revision Sessions",
+    "story": "A university department found that, across 400 students, those who attend optional revision sessions score on average 15% higher on final exams. Records also show that these students already had higher grades in the previous semester, before any revision sessions were offered.",
+    "question": "Which explanation is best supported by the information given?",
+    "options": [
+      "Academically diligent students both attend the sessions and study harder on their own.",
+      "The score difference between attendees and non-attendees is random variation between students.",
+      "Attending the revision sessions is what raises students' exam scores."
+    ],
+    "options_causal_claim": [
+      false,
+      false,
+      true
+    ],
+    "correct_option_index": 0,
+    "causal_cue_strength": 0.75,
+    "difficulty": 0.7,
+    "explanation": "The attendees were already stronger before the sessions existed, so diligence plausibly explains both attendance and scores; the data do not show that the sessions themselves cause the gap."
+  },
+  {
+    "id": 12,
+    "phase": "calibration",
+    "type": "coincidence",
+    "title": "Instant Elevator Response",
+    "story": "A visitor pressed the call button in a hotel lobby and the doors opened less than a second later. The elevator log shows the car had already been descending toward the lobby for 20 seconds, called by a guest upstairs.",
+    "question": "Which explanation is best supported by the information given?",
+    "options": [
+      "Pressing the button switched the motor to a rapid-response mode that opened the doors.",
+      "The car was already arriving for another reason, so its arrival and his press coincided.",
+      "Crowding in the lobby made the system dispatch the car and open the doors faster."
+    ],
+    "options_causal_claim": [
+      true,
+      false,
+      false
+    ],
+    "correct_option_index": 1,
+    "causal_cue_strength": 0.65,
+    "difficulty": 0.55,
+    "explanation": "The log shows the elevator was on its way before the press; the quick opening was a coincidence of timing, not a response."
+  },
+  {
+    "id": 13,
+    "phase": "prediction",
+    "type": "confounder",
+    "title": "Books at Home and Reading Scores",
+    "story": "In a survey of 500 families, children with more than 100 books at home score higher on reading tests. Among families whose parents have the same level of education, the number of books shows almost no relationship with the scores.",
+    "question": "Which explanation is best supported by the information given?",
+    "options": [
+      "Having many books around the home directly improves children's reading skills.",
+      "The link between the number of books and reading scores is a chance result of this survey.",
+      "Parents' education shapes both how many books a family owns and how well children read."
+    ],
+    "options_causal_claim": [
+      true,
+      false,
+      false
+    ],
+    "correct_option_index": 2,
+    "causal_cue_strength": 0.7,
+    "difficulty": 0.6,
+    "explanation": "Once parental education is held constant, the link almost vanishes, which points to education as a shared factor behind both."
+  },
+  {
+    "id": 14,
+    "phase": "prediction",
+    "type": "true_cause",
+    "title": "Library SMS Reminders",
+    "story": "A public library began sending SMS reminders before due dates: in its Central branch in March, and in the similar East branch only in June. Central's late returns fell by 30% in March while East's stayed the same; East's then fell by a similar amount in June. Borrowing numbers stayed steady in both branches.",
+    "question": "Which explanation is best supported by the information given?",
+    "options": [
+      "The reminders helped members remember and return their books on time.",
+      "Late returns fell in each branch because of random seasonal changes in reading habits.",
+      "A drop in the number of borrowers reduced both demand and late returns."
+    ],
+    "options_causal_claim": [
+      true,
+      false,
+      false
+    ],
+    "correct_option_index": 0,
+    "causal_cue_strength": 0.75,
+    "difficulty": 0.55,
+    "explanation": "Each branch's drop began exactly when its own reminders started, and not before, while borrowing stayed steady; that pattern is hard to explain except by the reminders."
+  },
+  {
+    "id": 15,
+    "phase": "prediction",
+    "type": "coincidence",
+    "title": "A Message from an Old Friend",
+    "story": "A man thought of an old friend he had not spoken to for two years. Two minutes later the friend texted him. The friend later explained that he wrote after finding an old photo of them while tidying his room.",
+    "question": "Which explanation is best supported by the information given?",
+    "options": [
+      "Two years of silence led both friends to think about each other at the same time.",
+      "His thought and the friend's text were unrelated events that happened close together.",
+      "His intense focus on the friend created a link that prompted the friend to get in touch."
+    ],
+    "options_causal_claim": [
+      false,
+      false,
+      true
+    ],
+    "correct_option_index": 1,
+    "causal_cue_strength": 0.65,
+    "difficulty": 0.45,
+    "explanation": "The friend's message had its own independent trigger, the photo. People forget the many times a thought is not followed by contact and remember only the rare match."
+  },
+  {
+    "id": 16,
+    "phase": "prediction",
+    "type": "true_cause",
+    "title": "Screen Scratch-Resistance Test",
+    "story": "A company tested two batches of 200 phone screens from the same glass production run, in the same machine, under identical pressure and friction. Only batch B had a new nano-coating. Batch B showed 40% fewer scratches, and a repeat test the next day gave a similar result.",
+    "question": "Which explanation is best supported by the information given?",
+    "options": [
+      "Differences in the underlying glass between the batches affected both weight and scratch resistance.",
+      "The difference falls within the testing machine's random measurement error.",
+      "The nano-coating made the surface harder and more resistant to friction."
+    ],
+    "options_causal_claim": [
+      false,
+      false,
+      true
+    ],
+    "correct_option_index": 2,
+    "causal_cue_strength": 0.85,
+    "difficulty": 0.4,
+    "explanation": "The batches differed only in the coating, and the repeat test shows the gap is not measurement noise."
+  },
+  {
+    "id": 17,
+    "phase": "prediction",
+    "type": "confounder",
+    "title": "Task-Management Tool",
+    "story": "A software company found that, among its 40 teams, those using an advanced task-management tool deliver projects ahead of schedule more often than those using spreadsheets. Each team chose its own tool, and the teams that chose the advanced tool had on average four more years of experience.",
+    "question": "Which explanation is best supported by the information given?",
+    "options": [
+      "The advanced tool streamlines work and removes bottlenecks, which speeds up delivery.",
+      "More experienced teams are both more likely to choose the advanced tool and to deliver faster.",
+      "The higher on-time rate of those teams is a chance result unrelated to the tool."
+    ],
+    "options_causal_claim": [
+      true,
+      false,
+      false
+    ],
+    "correct_option_index": 1,
+    "causal_cue_strength": 0.8,
+    "difficulty": 0.75,
+    "explanation": "Teams selected their own tools, and experience is linked to both the choice and speed, so the comparison cannot show that the tool itself is responsible."
+  },
+  {
+    "id": 18,
+    "phase": "prediction",
+    "type": "coincidence",
+    "title": "Restaurant Music and Arriving Diners",
+    "story": "A restaurant manager changed the background playlist to soft jazz at 7:50 pm. Within ten minutes three families walked in. The reservation book shows that all three had booked tables for 8:00 pm that morning.",
+    "question": "Which explanation is best supported by the information given?",
+    "options": [
+      "The families' arrival and the change of music were unrelated and merely close in time.",
+      "The new music created an inviting atmosphere that drew passers-by inside.",
+      "A sudden rise in street foot traffic led the manager to change the music and the families to come in."
+    ],
+    "options_causal_claim": [
+      false,
+      true,
+      false
+    ],
+    "correct_option_index": 0,
+    "causal_cue_strength": 0.6,
+    "difficulty": 0.6,
+    "explanation": "The families had booked in the morning, long before the music changed, so the music cannot explain why they came."
+  },
+  {
+    "id": 19,
+    "phase": "prediction",
+    "type": "true_cause",
+    "title": "Water Purity Analysis",
+    "story": "Two identical water dispensers with the same pipes were connected to the same source for a month. Unit 1 contained an activated-carbon filter; Unit 2 did not. Weekly lab tests showed organic impurities in Unit 1 at about one-fifth of the level in Unit 2, in each of the four weeks.",
+    "question": "Which explanation is best supported by the information given?",
+    "options": [
+      "The difference between the units reflects natural variation between the water samples.",
+      "The activated-carbon filter trapped organic impurities as the water passed through.",
+      "Differences in pipe flow speed reduced both mineral deposits and impurities in Unit 1."
+    ],
+    "options_causal_claim": [
+      false,
+      true,
+      false
+    ],
+    "correct_option_index": 1,
+    "causal_cue_strength": 0.9,
+    "difficulty": 0.35,
+    "explanation": "The units differed only in the filter, and the gap was consistent across four weekly tests, so chance and plumbing differences are unlikely."
+  },
+  {
+    "id": 20,
+    "phase": "prediction",
+    "type": "confounder",
+    "title": "Racing Shoes and Marathon Times",
+    "story": "Results of a local marathon show that runners wearing a particular expensive carbon-plated shoe finish about 12 minutes faster than other runners. Those runners also trained, on average, 70 km more per week than the rest.",
+    "question": "Which explanation is best supported by the information given?",
+    "options": [
+      "Dedicated training leads runners both to buy specialist shoes and to run faster.",
+      "The shoe's carbon plate and design are what make these runners finish faster.",
+      "These runners' faster times are a chance result that has nothing to do with the shoe."
+    ],
+    "options_causal_claim": [
+      false,
+      true,
+      false
+    ],
+    "correct_option_index": 0,
+    "causal_cue_strength": 0.8,
+    "difficulty": 0.65,
+    "explanation": "Heavier training is linked to both the shoe choice and speed, so the data cannot separate the shoe's effect from the effect of training."
+  },
+  {
+    "id": 21,
+    "phase": "prediction",
+    "type": "coincidence",
+    "title": "Cloud Sync and the Wireless Mouse",
+    "story": "A designer's cloud sync froze while her cursor kept moving normally. She switched her wireless mouse off and on, and the sync resumed seconds later. The provider's status page shows an outage in her region from 10:02 to 10:14; she restarted the mouse at 10:13.",
+    "question": "Which explanation is best supported by the information given?",
+    "options": [
+      "A background operating-system update paused both the mouse and the sync before restoring them.",
+      "Restarting the mouse refreshed the wireless connection and so restored the sync.",
+      "The provider's outage ended at that moment by coincidence, unrelated to the mouse."
+    ],
+    "options_causal_claim": [
+      false,
+      true,
+      false
+    ],
+    "correct_option_index": 2,
+    "causal_cue_strength": 0.7,
+    "difficulty": 0.55,
+    "explanation": "The outage had its own end time just after her restart, and the mouse never stopped working, so the mouse cannot have fixed the sync."
+  },
+  {
+    "id": 22,
+    "phase": "prediction",
+    "type": "true_cause",
+    "title": "Automatic Door Sensor",
+    "story": "A mall's automatic door often opened late. A technician replaced its infrared motion sensor and changed nothing else. Before the replacement the door opened late in 9 of 20 test crossings; afterwards in none of 20, and it has stayed that way for two months.",
+    "question": "Which explanation is best supported by the information given?",
+    "options": [
+      "The new sensor detects approaching people accurately and sends the opening signal on time.",
+      "Cleaning the door's metal tracks reduced friction and improved the sensor's response at once.",
+      "The improvement happened by chance and has nothing to do with the new sensor."
+    ],
+    "options_causal_claim": [
+      true,
+      false,
+      false
+    ],
+    "correct_option_index": 0,
+    "causal_cue_strength": 0.8,
+    "difficulty": 0.5,
+    "explanation": "Only the sensor changed, the sensor controls when the door opens, and the improvement has lasted two months; chance is unlikely."
+  },
+  {
+    "id": 23,
+    "phase": "prediction",
+    "type": "confounder",
+    "title": "Outdoor Seating and Café Ratings",
+    "story": "A hospitality study found that cafés with large outdoor seating areas receive higher ratings on review apps. Most of those cafés are on the seafront or in the old city, and when cafés in the same area are compared, outdoor seating makes no difference to ratings.",
+    "question": "Which explanation is best supported by the information given?",
+    "options": [
+      "The higher ratings of cafés with outdoor seating come from random differences between reviewers.",
+      "Attractive locations make outdoor seating possible and also make customers happier.",
+      "Outdoor seating directly makes customers give higher ratings."
+    ],
+    "options_causal_claim": [
+      false,
+      false,
+      true
+    ],
+    "correct_option_index": 1,
+    "causal_cue_strength": 0.75,
+    "difficulty": 0.7,
+    "explanation": "Within the same area, outdoor seating makes no difference; location is the shared factor behind both the seating and the ratings."
+  },
+  {
+    "id": 24,
+    "phase": "prediction",
+    "type": "coincidence",
+    "title": "A Streak of Heads",
+    "story": "In a classroom exercise, a fair coin landed heads five times in a row, and a student claimed the sixth toss was now much more likely to be tails. The teacher recorded 2,000 tosses: every time five heads had just occurred, the next toss was tails about half the time.",
+    "question": "Which explanation is best supported by the information given?",
+    "options": [
+      "Five heads in a row physically raises the chance of tails on the next toss.",
+      "The way the coin is flipped influences both the balance of the tosses and the repeated results.",
+      "Each toss is independent of the earlier ones, so the streak was just chance."
+    ],
+    "options_causal_claim": [
+      true,
+      false,
+      false
+    ],
+    "correct_option_index": 2,
+    "causal_cue_strength": 0.6,
+    "difficulty": 0.65,
+    "explanation": "A fair coin has no memory: streaks happen by chance and do not change the odds of the next toss (the gambler's fallacy)."
+  }
+]
